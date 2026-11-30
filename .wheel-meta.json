@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1044,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-com-106",
+  "project": "home-loan-brokers-central-coast-planning-guide-2ac007dd27b2f4bf",
+  "parent_t1_ref": "financebrokercentralcoast-com-152",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "home loan brokers central coast planning guide",
+  "intended_url": "https://sitesau.github.io/financebrokercentralcoast-com-106/",
+  "tier": "T2",
+  "writeback_nonce": "7b44be4a79471a70",
+  "links": [
+    {
+      "target_url": "http://home-loan-brokers-central-coast-e1a862028600eb4498cf5510b487778.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "Home Loan Brokers Central Coast: Finding the Right Broker",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
